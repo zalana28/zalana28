@@ -5,6 +5,10 @@
 
 I build smart contracts and the interfaces people use to interact with them. My work spans EVM analysis, stablecoin payments, and developer tools.
 
+<img src="./assets/skyline.svg" width="100%" alt="GitHub contributions over 52 weeks. Each tower represents one week. Taller towers mean more contributions.">
+
+<img src="./assets/circuit.svg" width="100%" alt="Stack — React, Next.js, TypeScript, Node.js, Wagmi, Viem and Solidity">
+
 ### Selected work
 
 <img src="./assets/audit.svg" width="28" height="28" align="absmiddle" alt="">  [**EVM MCP Auditor**](https://github.com/zalana28/evm-mcp-auditor)　`TypeScript`<br>
@@ -20,7 +24,5 @@ Swap stablecoins on Arc Testnet.
 Create invoices and track freelance payments on Arc Testnet.
 
 ---
-
-**Stack**　Solidity · TypeScript · React · Next.js · Wagmi · Viem · Node.js
 
 [**X**](https://x.com/zacxkzi)　/　[Instagram](https://instagram.com/zacxkzi)　/　[YouTube](https://youtube.com/@zacxkzi)　/　[Email](mailto:vanzaki28@gmail.com)

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268">
+<title>Zalana’s stack — React, Next.js, TypeScript, Wagmi, Viem, Solidity and Node.js</title>
+<defs>
+<radialGradient id="plate"><stop stop-color="#253245"/><stop offset=".68" stop-color="#101522"/><stop offset="1" stop-color="#0a0d17"/></radialGradient>
+<linearGradient id="gold" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#fff3cb"/><stop offset=".38" stop-color="#ff8040"/><stop offset=".51" stop-color="#ffdc9c"/><stop offset="1" stop-color="#da461e"/></linearGradient>
+<linearGradient id="glass" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#413937"/><stop offset=".48" stop-color="#161623"/><stop offset=".5" stop-color="#10101b"/><stop offset="1" stop-color="#1f2835"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#33394b"/></pattern>
+<pattern id="pins" width="10" height="20" patternUnits="userSpaceOnUse"><rect x="2" width="5" height="20" fill="url(#gold)"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<style>
+@keyframes send{from{stroke-dashoffset:40}to{stroke-dashoffset:-420}}
+@keyframes pulse{0%,100%{opacity:.15}50%{opacity:.75}}
+@keyframes edge{to{stroke-dashoffset:-640}}
+.beam{animation:send 4s linear infinite;stroke-dasharray:36 470}
+.cpu{animation:pulse 4s ease-in-out infinite}
+.edge{animation:edge 8s linear infinite;stroke-dasharray:95 545}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.beam{stroke-dashoffset:-100}}
+</style></defs>
+<rect width="1200" height="268" fill="url(#plate)"/><rect width="1200" height="268" fill="url(#dots)"/>
+<g>
+<path d="M259 39h42L338 76H404l10 10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="39" r="3" fill="#66e1fc"/>
+<path d="M248 46h60L345 83H411l10 10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="46" r="3" fill="#66e1fc"/>
+<path d="M237 53h78L352 90H418l10 10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="237" cy="53" r="3" fill="#66e1fc"/>
+<path d="M237 53h78L352 90H418l10 10H528" stroke="#66e1fc" class="beam" style="animation-delay:-0.0s" fill="none" stroke-width="4"/>
+<path d="M248 60h74L359 97H425l10 10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="60" r="3" fill="#66e1fc"/>
+<path d="M259 67h70L366 104H432l10 10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="67" r="3" fill="#66e1fc"/>
+<path d="M259 120h42L338 120H404l0 0H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="120" r="3" fill="#66e1fc"/>
+<path d="M248 127h60L345 127H411l0 0H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="127" r="3" fill="#66e1fc"/>
+<path d="M237 134h78L352 134H418l0 0H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="237" cy="134" r="3" fill="#66e1fc"/>
+<path d="M237 134h78L352 134H418l0 0H528" stroke="#66e1fc" class="beam" style="animation-delay:-1.31s" fill="none" stroke-width="4"/>
+<path d="M248 141h74L359 141H425l0 0H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="141" r="3" fill="#66e1fc"/>
+<path d="M259 148h70L366 148H432l0 0H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="148" r="3" fill="#66e1fc"/>
+<path d="M259 201h42L338 164H404l-10 -10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="201" r="3" fill="#66e1fc"/>
+<path d="M248 208h60L345 171H411l-10 -10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="208" r="3" fill="#66e1fc"/>
+<path d="M237 215h78L352 178H418l-10 -10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="237" cy="215" r="3" fill="#66e1fc"/>
+<path d="M237 215h78L352 178H418l-10 -10H528" stroke="#66e1fc" class="beam" style="animation-delay:-2.62s" fill="none" stroke-width="4"/>
+<path d="M248 222h74L359 185H425l-10 -10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="222" r="3" fill="#66e1fc"/>
+<path d="M259 229h70L366 192H432l-10 -10H528" stroke="#66e1fc" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="229" r="3" fill="#66e1fc"/>
+<path d="M302 0l55 55h75l42 42h63M302 268l55 -55h75l42 -42h63" fill="none" stroke="#455367" opacity=".55"/>
+<path d="M328 0l55 55h75l42 42h63M328 268l55 -55h75l42 -42h63" fill="none" stroke="#455367" opacity=".55"/>
+<path d="M354 0l55 55h75l42 42h63M354 268l55 -55h75l42 -42h63" fill="none" stroke="#455367" opacity=".55"/>
+<path d="M380 0l55 55h75l42 42h63M380 268l55 -55h75l42 -42h63" fill="none" stroke="#455367" opacity=".55"/>
+</g>
+<text x="203" y="63" font-family="monospace" font-size="30" font-weight="bold" text-anchor="end" fill="#ffeed9">React</text>
+<text x="203" y="144" font-family="monospace" font-size="30" font-weight="bold" text-anchor="end" fill="#ffeed9">Next.js</text>
+<text x="203" y="225" font-family="monospace" font-size="30" font-weight="bold" text-anchor="end" fill="#ffeed9">TypeScript</text>
+<g transform="translate(1200 0) scale(-1 1)">
+<path d="M259 39h42L338 76H404l10 10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="39" r="3" fill="#ff9659"/>
+<path d="M248 46h60L345 83H411l10 10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="46" r="3" fill="#ff9659"/>
+<path d="M237 53h78L352 90H418l10 10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="237" cy="53" r="3" fill="#ff9659"/>
+<path d="M237 53h78L352 90H418l10 10H528" stroke="#ff9659" class="beam" style="animation-delay:-0.68s" fill="none" stroke-width="4"/>
+<path d="M248 60h74L359 97H425l10 10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="60" r="3" fill="#ff9659"/>
+<path d="M259 67h70L366 104H432l10 10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="67" r="3" fill="#ff9659"/>
+<path d="M259 120h42L338 120H404l0 0H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="120" r="3" fill="#ff9659"/>
+<path d="M248 127h60L345 127H411l0 0H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="127" r="3" fill="#ff9659"/>
+<path d="M237 134h78L352 134H418l0 0H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="237" cy="134" r="3" fill="#ff9659"/>
+<path d="M237 134h78L352 134H418l0 0H528" stroke="#ff9659" class="beam" style="animation-delay:-1.9900000000000002s" fill="none" stroke-width="4"/>
+<path d="M248 141h74L359 141H425l0 0H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="141" r="3" fill="#ff9659"/>
+<path d="M259 148h70L366 148H432l0 0H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="148" r="3" fill="#ff9659"/>
+<path d="M259 201h42L338 164H404l-10 -10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="201" r="3" fill="#ff9659"/>
+<path d="M248 208h60L345 171H411l-10 -10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="208" r="3" fill="#ff9659"/>
+<path d="M237 215h78L352 178H418l-10 -10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="237" cy="215" r="3" fill="#ff9659"/>
+<path d="M237 215h78L352 178H418l-10 -10H528" stroke="#ff9659" class="beam" style="animation-delay:-3.3000000000000003s" fill="none" stroke-width="4"/>
+<path d="M248 222h74L359 185H425l-10 -10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="248" cy="222" r="3" fill="#ff9659"/>
+<path d="M259 229h70L366 192H432l-10 -10H528" stroke="#ff9659" opacity=".34" fill="none" stroke-width="2"/><circle cx="259" cy="229" r="3" fill="#ff9659"/>
+<path d="M302 0l55 55h75l42 42h63M302 268l55 -55h75l42 -42h63" fill="none" stroke="#455367" opacity=".55"/>
+<path d="M328 0l55 55h75l42 42h63M328 268l55 -55h75l42 -42h63" fill="none" stroke="#455367" opacity=".55"/>
+<path d="M354 0l55 55h75l42 42h63M354 268l55 -55h75l42 -42h63" fill="none" stroke="#455367" opacity=".55"/>
+<path d="M380 0l55 55h75l42 42h63M380 268l55 -55h75l42 -42h63" fill="none" stroke="#455367" opacity=".55"/>
+</g>
+<text x="997" y="63" font-family="monospace" font-size="30" font-weight="bold" text-anchor="start" fill="#ffeed9">Wagmi</text>
+<text x="997" y="144" font-family="monospace" font-size="30" font-weight="bold" text-anchor="start" fill="#ffeed9">Viem</text>
+<text x="997" y="225" font-family="monospace" font-size="30" font-weight="bold" text-anchor="start" fill="#ffeed9">Solidity</text>
+<rect transform="rotate(0 600 134)" x="530" y="40" width="140" height="19" fill="url(#pins)"/>
+<rect transform="rotate(90 600 134)" x="530" y="40" width="140" height="19" fill="url(#pins)"/>
+<rect transform="rotate(180 600 134)" x="530" y="40" width="140" height="19" fill="url(#pins)"/>
+<rect transform="rotate(270 600 134)" x="530" y="40" width="140" height="19" fill="url(#pins)"/>
+<rect x="515" y="49" width="170" height="170" rx="18" fill="#070a10" stroke="#655142" stroke-width="3"/>
+<rect x="520" y="54" width="160" height="160" rx="14" fill="url(#glass)" stroke="#a07960" stroke-width="2"/>
+<rect class="edge" x="520" y="54" width="160" height="160" rx="14" stroke="#fff3bf" fill="none" stroke-width="3"/>
+<path id="z" d="M563 85h94l-7 21 -61 47h48l-7 20h-94l7 -20 60 -47h-47Z" fill="url(#gold)" transform="translate(3 -6)"/>
+<use href="#z" class="cpu" filter="url(#glow)"/>
+<text x="600" y="193" text-anchor="middle" font-family="monospace" font-size="16" fill="#ffdeaa" letter-spacing="3">NODE.JS</text></svg>
