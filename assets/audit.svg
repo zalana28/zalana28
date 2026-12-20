@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<style>@keyframes play{0%,100%{transform:translateY(0)}50%{transform:translateY(28px)}}.move{transform-origin:32px 32px;animation:play 5s linear infinite;animation-delay:0s;stroke-dasharray:none}@media(prefers-reduced-motion:reduce){.move{animation:none}}</style>
+<rect width="64" height="64" rx="14" fill="#191524"/>
+<g fill="none" stroke="#ffeed6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 17h32v30H16zM23 25h17M23 32h9M23 39h13"/><path class="move" stroke="#ff733f" d="M10 18h44"/></g></svg>

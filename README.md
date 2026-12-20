@@ -7,16 +7,16 @@ I build smart contracts and the interfaces people use to interact with them. My 
 
 ### Selected work
 
-[**EVM MCP Auditor**](https://github.com/zalana28/evm-mcp-auditor)　`TypeScript`<br>
+<img src="./assets/audit.svg" width="28" height="28" align="absmiddle" alt="">  [**EVM MCP Auditor**](https://github.com/zalana28/evm-mcp-auditor)　`TypeScript`<br>
 Inspect smart contracts and decode EVM bytecode from an MCP client.
 
-[**Continuum**](https://github.com/zalana28/continuum)　`Python`<br>
+<img src="./assets/continuum.svg" width="28" height="28" align="absmiddle" alt="">  [**Continuum**](https://github.com/zalana28/continuum)　`Python`<br>
 See how analysts handled similar alerts during incident triage.
 
-[**Coco DEX**](https://github.com/zalana28/coco-dex)　`Solidity`<br>
+<img src="./assets/coco.svg" width="28" height="28" align="absmiddle" alt="">  [**Coco DEX**](https://github.com/zalana28/coco-dex)　`Solidity`<br>
 Swap stablecoins on Arc Testnet.
 
-[**Flowbill**](https://github.com/zalana28/flowbill-arc)　`TypeScript`<br>
+<img src="./assets/invoice.svg" width="28" height="28" align="absmiddle" alt="">  [**Flowbill**](https://github.com/zalana28/flowbill-arc)　`TypeScript`<br>
 Create invoices and track freelance payments on Arc Testnet.
 
 ---

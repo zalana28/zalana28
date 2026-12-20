@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<style>@keyframes play{to{transform:rotate(360deg)}}.move{transform-origin:32px 32px;animation:play 6s linear infinite;animation-delay:-1s;stroke-dasharray:none}@media(prefers-reduced-motion:reduce){.move{animation:none}}</style>
+<rect width="64" height="64" rx="14" fill="#191524"/>
+<g fill="none" stroke="#ffeed6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="18"/><circle cx="32" cy="32" r="6"/><circle class="move" cx="32" cy="14" r="5" fill="#ff733f" stroke="#ff733f"/></g></svg>
