@@ -1,0 +1,28 @@
+name: Refresh contribution skyline
+on:
+  schedule:
+    - cron: '28 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-skyline
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw weekly towers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eo pipefail
+          gh api graphql -f query='query{user(login:"zalana28"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}' | python3 scripts/skyline.py
+      - name: Publish changed artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/skyline.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh weekly skyline [skip ci]"
+            git push origin HEAD:main
+          fi
