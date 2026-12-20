@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Draw weekly towers
         env:
           GH_TOKEN: ${{ github.token }}
@@ -24,5 +26,11 @@ jobs:
           git add assets/skyline.svg
           if ! git diff --cached --quiet; then
             git commit -m "Refresh weekly skyline [skip ci]"
-            git push origin HEAD:main
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep "$((attempt * 3))"
+            done
+            exit 1
           fi
