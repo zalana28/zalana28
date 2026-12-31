@@ -954,556 +954,534 @@
 <rect x="248" y="265" width="18" height="3" fill="#726694" />
 <rect x="270" y="265" width="18" height="3" fill="#726694" />
 <rect x="292" y="265" width="18" height="3" fill="#726694" />
-<g class="tower" style="animation-delay:0.416s"><title>2026-04-02 · 2 contributions</title>
-<rect x="314" y="253" width="19" height="15" fill="#0d1027" />
-<rect x="314" y="253" width="19" height="2" fill="#51cee9" />
-<rect x="315" y="256" width="16" height="11" fill="url(#windows)" opacity=".6"/>
-<rect x="315" y="261" width="4" height="4" fill="#0d1027" />
-<rect x="315" y="258" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-3.0s"/>
+<g class="tower" style="animation-delay:0.416s"><title>2026-04-03 · 10 contributions</title>
+<rect x="314" y="237" width="19" height="31" fill="#0d1027" />
+<rect x="314" y="237" width="19" height="2" fill="#51cee9" />
+<rect x="315" y="240" width="16" height="27" fill="url(#windows)" opacity=".6"/>
+<rect x="315" y="264" width="10" height="4" fill="#0d1027" />
+<rect x="315" y="239" width="5" height="4" fill="#0d1027" />
+<rect x="315" y="242" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-3.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.448s"><title>2026-04-09 · 12 contributions</title>
-<rect x="336" y="232" width="19" height="36" fill="#0d1027" />
-<rect x="336" y="232" width="19" height="2" fill="#51cee9" />
-<rect x="337" y="235" width="16" height="32" fill="url(#windows)" opacity=".3"/>
-<rect x="337" y="263" width="11" height="4" fill="#0d1027" />
-<rect x="337" y="245" width="4" height="4" fill="#0d1027" />
-<rect x="337" y="241" width="9" height="4" fill="#0d1027" />
-<rect x="337" y="237" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.0s"/>
+<g class="tower" style="animation-delay:0.448s"><title>2026-04-10 · 4 contributions</title>
+<rect x="336" y="248" width="19" height="20" fill="#0d1027" />
+<rect x="336" y="248" width="19" height="2" fill="#51cee9" />
+<rect x="337" y="251" width="16" height="16" fill="url(#windows)" opacity=".6"/>
+<rect x="337" y="264" width="17" height="4" fill="#0d1027" />
+<rect x="337" y="253" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.0s"/>
 </g>
 <rect x="358" y="265" width="18" height="3" fill="#726694" />
-<g class="tower" style="animation-delay:0.512s"><title>2026-04-23 · 45 contributions</title>
-<rect x="380" y="198" width="19" height="70" fill="#0d1027" />
-<rect x="380" y="198" width="19" height="2" fill="#51cee9" />
-<rect x="381" y="201" width="16" height="66" fill="url(#windows)" opacity=".7"/>
-<rect x="383" y="191" width="11" height="7" fill="#101023" />
-<rect x="388" y="181" width="2" height="13" fill="#111528" />
-<rect x="387" y="179" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="381" y="209" width="9" height="4" fill="#0d1027" />
-<rect x="381" y="210" width="12" height="4" fill="#0d1027" />
-<rect x="381" y="201" width="16" height="4" fill="#0d1027" />
-<rect x="381" y="238" width="9" height="4" fill="#0d1027" />
-<rect x="381" y="229" width="15" height="4" fill="#0d1027" />
-<rect x="381" y="227" width="4" height="4" fill="#0d1027" />
-<rect x="381" y="203" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.0s"/>
+<g class="tower" style="animation-delay:0.512s"><title>2026-04-24 · 45 contributions</title>
+<rect x="380" y="202" width="19" height="66" fill="#0d1027" />
+<rect x="380" y="202" width="19" height="2" fill="#51cee9" />
+<rect x="381" y="205" width="16" height="62" fill="url(#windows)" opacity=".4"/>
+<rect x="383" y="195" width="11" height="7" fill="#101023" />
+<rect x="388" y="185" width="2" height="13" fill="#111528" />
+<rect x="387" y="183" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="381" y="205" width="5" height="4" fill="#0d1027" />
+<rect x="381" y="227" width="13" height="4" fill="#0d1027" />
+<rect x="381" y="208" width="9" height="4" fill="#0d1027" />
+<rect x="381" y="209" width="12" height="4" fill="#0d1027" />
+<rect x="381" y="255" width="4" height="4" fill="#0d1027" />
+<rect x="381" y="254" width="17" height="4" fill="#0d1027" />
+<rect x="381" y="207" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.0s"/>
 </g>
 <rect x="402" y="265" width="18" height="3" fill="#726694" />
-<g class="tower" style="animation-delay:0.576s"><title>2026-05-07 · 41 contributions</title>
-<rect x="424" y="202" width="19" height="66" fill="#0d1027" />
-<rect x="424" y="202" width="19" height="2" fill="#51cee9" />
-<rect x="425" y="205" width="16" height="62" fill="url(#windows)" opacity=".6"/>
-<rect x="427" y="195" width="11" height="7" fill="#101023" />
-<rect x="432" y="185" width="2" height="13" fill="#111528" />
-<rect x="431" y="183" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="425" y="261" width="10" height="4" fill="#0d1027" />
-<rect x="425" y="255" width="12" height="4" fill="#0d1027" />
-<rect x="425" y="254" width="5" height="4" fill="#0d1027" />
-<rect x="425" y="253" width="10" height="4" fill="#0d1027" />
-<rect x="425" y="226" width="12" height="4" fill="#0d1027" />
-<rect x="425" y="248" width="11" height="4" fill="#0d1027" />
-<rect x="425" y="207" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.0s"/>
+<g class="tower" style="animation-delay:0.576s"><title>2026-05-08 · 59 contributions</title>
+<rect x="424" y="192" width="19" height="76" fill="#0d1027" />
+<rect x="424" y="192" width="19" height="2" fill="#51cee9" />
+<rect x="425" y="195" width="16" height="72" fill="url(#windows)" opacity=".5"/>
+<rect x="427" y="185" width="11" height="7" fill="#101023" />
+<rect x="432" y="175" width="2" height="13" fill="#111528" />
+<rect x="431" y="173" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="425" y="238" width="7" height="4" fill="#0d1027" />
+<rect x="425" y="221" width="4" height="4" fill="#0d1027" />
+<rect x="425" y="249" width="10" height="4" fill="#0d1027" />
+<rect x="425" y="260" width="16" height="4" fill="#0d1027" />
+<rect x="425" y="204" width="16" height="4" fill="#0d1027" />
+<rect x="425" y="248" width="9" height="4" fill="#0d1027" />
+<rect x="425" y="197" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.608s"><title>2026-05-14 · 140 contributions</title>
-<rect x="446" y="145" width="19" height="123" fill="#0d1027" />
-<rect x="446" y="145" width="19" height="2" fill="#ff8952" />
-<rect x="447" y="148" width="16" height="119" fill="url(#amber)" opacity=".6"/>
-<rect x="449" y="138" width="11" height="7" fill="#101023" />
-<rect x="454" y="128" width="2" height="13" fill="#111528" />
-<rect x="453" y="126" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="447" y="172" width="12" height="4" fill="#0d1027" />
-<rect x="447" y="249" width="12" height="4" fill="#0d1027" />
-<rect x="447" y="175" width="12" height="4" fill="#0d1027" />
-<rect x="447" y="228" width="8" height="4" fill="#0d1027" />
-<rect x="447" y="207" width="13" height="4" fill="#0d1027" />
-<rect x="447" y="163" width="10" height="4" fill="#0d1027" />
-<rect x="447" y="170" width="17" height="4" fill="#0d1027" />
-<rect x="447" y="238" width="9" height="4" fill="#0d1027" />
-<rect x="447" y="246" width="7" height="4" fill="#0d1027" />
-<rect x="447" y="246" width="16" height="4" fill="#0d1027" />
-<rect x="447" y="227" width="17" height="4" fill="#0d1027" />
-<rect x="447" y="150" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.5s"/>
+<g class="tower" style="animation-delay:0.608s"><title>2026-05-15 · 122 contributions</title>
+<rect x="446" y="159" width="19" height="109" fill="#0d1027" />
+<rect x="446" y="159" width="19" height="2" fill="#ff8952" />
+<rect x="447" y="162" width="16" height="105" fill="url(#amber)" opacity=".7"/>
+<rect x="449" y="152" width="11" height="7" fill="#101023" />
+<rect x="454" y="142" width="2" height="13" fill="#111528" />
+<rect x="453" y="140" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="447" y="250" width="11" height="4" fill="#0d1027" />
+<rect x="447" y="223" width="7" height="4" fill="#0d1027" />
+<rect x="447" y="230" width="16" height="4" fill="#0d1027" />
+<rect x="447" y="230" width="7" height="4" fill="#0d1027" />
+<rect x="447" y="227" width="14" height="4" fill="#0d1027" />
+<rect x="447" y="198" width="11" height="4" fill="#0d1027" />
+<rect x="447" y="235" width="6" height="4" fill="#0d1027" />
+<rect x="447" y="213" width="6" height="4" fill="#0d1027" />
+<rect x="447" y="252" width="9" height="4" fill="#0d1027" />
+<rect x="447" y="164" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.5s"/>
 </g>
-<g class="tower" style="animation-delay:0.640s"><title>2026-05-21 · 122 contributions</title>
-<rect x="468" y="154" width="19" height="114" fill="#0d1027" />
-<rect x="468" y="154" width="19" height="2" fill="#ff8952" />
-<rect x="469" y="157" width="16" height="110" fill="url(#amber)" opacity=".8"/>
-<rect x="471" y="147" width="11" height="7" fill="#101023" />
-<rect x="476" y="137" width="2" height="13" fill="#111528" />
-<rect x="475" y="135" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="469" y="164" width="17" height="4" fill="#0d1027" />
-<rect x="469" y="257" width="17" height="4" fill="#0d1027" />
-<rect x="469" y="223" width="7" height="4" fill="#0d1027" />
-<rect x="469" y="260" width="4" height="4" fill="#0d1027" />
-<rect x="469" y="232" width="10" height="4" fill="#0d1027" />
-<rect x="469" y="266" width="14" height="4" fill="#0d1027" />
-<rect x="469" y="240" width="10" height="4" fill="#0d1027" />
-<rect x="469" y="222" width="10" height="4" fill="#0d1027" />
-<rect x="469" y="170" width="15" height="4" fill="#0d1027" />
-<rect x="469" y="201" width="7" height="4" fill="#0d1027" />
-<rect x="469" y="159" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-3.0s"/>
+<g class="tower" style="animation-delay:0.640s"><title>2026-05-22 · 125 contributions</title>
+<rect x="468" y="157" width="19" height="111" fill="#0d1027" />
+<rect x="468" y="157" width="19" height="2" fill="#ff8952" />
+<rect x="469" y="160" width="16" height="107" fill="url(#amber)" opacity=".9"/>
+<rect x="471" y="150" width="11" height="7" fill="#101023" />
+<rect x="476" y="140" width="2" height="13" fill="#111528" />
+<rect x="475" y="138" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="469" y="183" width="16" height="4" fill="#0d1027" />
+<rect x="469" y="259" width="14" height="4" fill="#0d1027" />
+<rect x="469" y="265" width="15" height="4" fill="#0d1027" />
+<rect x="469" y="167" width="17" height="4" fill="#0d1027" />
+<rect x="469" y="260" width="17" height="4" fill="#0d1027" />
+<rect x="469" y="226" width="7" height="4" fill="#0d1027" />
+<rect x="469" y="263" width="4" height="4" fill="#0d1027" />
+<rect x="469" y="235" width="10" height="4" fill="#0d1027" />
+<rect x="469" y="245" width="14" height="4" fill="#0d1027" />
+<rect x="469" y="213" width="12" height="4" fill="#0d1027" />
+<rect x="469" y="162" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-3.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.672s"><title>2026-05-28 · 60 contributions</title>
-<rect x="490" y="188" width="19" height="80" fill="#0d1027" />
-<rect x="490" y="188" width="19" height="2" fill="#51cee9" />
-<rect x="491" y="191" width="16" height="76" fill="url(#windows)" opacity=".6"/>
-<rect x="493" y="181" width="11" height="7" fill="#101023" />
-<rect x="498" y="171" width="2" height="13" fill="#111528" />
-<rect x="497" y="169" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="491" y="219" width="10" height="4" fill="#0d1027" />
-<rect x="491" y="218" width="5" height="4" fill="#0d1027" />
-<rect x="491" y="226" width="6" height="4" fill="#0d1027" />
-<rect x="491" y="201" width="16" height="4" fill="#0d1027" />
-<rect x="491" y="201" width="4" height="4" fill="#0d1027" />
-<rect x="491" y="211" width="7" height="4" fill="#0d1027" />
-<rect x="491" y="242" width="13" height="4" fill="#0d1027" />
-<rect x="491" y="193" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.0s"/>
+<g class="tower" style="animation-delay:0.672s"><title>2026-05-29 · 57 contributions</title>
+<rect x="490" y="193" width="19" height="75" fill="#0d1027" />
+<rect x="490" y="193" width="19" height="2" fill="#51cee9" />
+<rect x="491" y="196" width="16" height="71" fill="url(#windows)" opacity=".6"/>
+<rect x="493" y="186" width="11" height="7" fill="#101023" />
+<rect x="498" y="176" width="2" height="13" fill="#111528" />
+<rect x="497" y="174" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="491" y="209" width="15" height="4" fill="#0d1027" />
+<rect x="491" y="240" width="7" height="4" fill="#0d1027" />
+<rect x="491" y="247" width="15" height="4" fill="#0d1027" />
+<rect x="491" y="224" width="10" height="4" fill="#0d1027" />
+<rect x="491" y="223" width="5" height="4" fill="#0d1027" />
+<rect x="491" y="231" width="6" height="4" fill="#0d1027" />
+<rect x="491" y="198" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.704s"><title>2026-06-04 · 108 contributions</title>
-<rect x="512" y="160" width="19" height="108" fill="#0d1027" />
-<rect x="512" y="160" width="19" height="2" fill="#ff8952" />
-<rect x="513" y="163" width="16" height="104" fill="url(#amber)" opacity=".3"/>
-<rect x="515" y="153" width="11" height="7" fill="#101023" />
-<rect x="520" y="143" width="2" height="13" fill="#111528" />
-<rect x="519" y="141" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="513" y="240" width="15" height="4" fill="#0d1027" />
-<rect x="513" y="165" width="9" height="4" fill="#0d1027" />
-<rect x="513" y="258" width="6" height="4" fill="#0d1027" />
-<rect x="513" y="188" width="17" height="4" fill="#0d1027" />
-<rect x="513" y="214" width="4" height="4" fill="#0d1027" />
-<rect x="513" y="171" width="12" height="4" fill="#0d1027" />
-<rect x="513" y="229" width="13" height="4" fill="#0d1027" />
-<rect x="513" y="208" width="6" height="4" fill="#0d1027" />
-<rect x="513" y="195" width="15" height="4" fill="#0d1027" />
-<rect x="513" y="165" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-0.5s"/>
+<g class="tower" style="animation-delay:0.704s"><title>2026-06-05 · 129 contributions</title>
+<rect x="512" y="155" width="19" height="113" fill="#0d1027" />
+<rect x="512" y="155" width="19" height="2" fill="#ff8952" />
+<rect x="513" y="158" width="16" height="109" fill="url(#amber)" opacity=".3"/>
+<rect x="515" y="148" width="11" height="7" fill="#101023" />
+<rect x="520" y="138" width="2" height="13" fill="#111528" />
+<rect x="519" y="136" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="513" y="256" width="5" height="4" fill="#0d1027" />
+<rect x="513" y="163" width="14" height="4" fill="#0d1027" />
+<rect x="513" y="178" width="7" height="4" fill="#0d1027" />
+<rect x="513" y="209" width="13" height="4" fill="#0d1027" />
+<rect x="513" y="159" width="13" height="4" fill="#0d1027" />
+<rect x="513" y="249" width="4" height="4" fill="#0d1027" />
+<rect x="513" y="200" width="16" height="4" fill="#0d1027" />
+<rect x="513" y="180" width="7" height="4" fill="#0d1027" />
+<rect x="513" y="264" width="10" height="4" fill="#0d1027" />
+<rect x="513" y="161" width="5" height="4" fill="#0d1027" />
+<rect x="513" y="160" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-0.5s"/>
 </g>
-<g class="tower" style="animation-delay:0.736s"><title>2026-06-11 · 102 contributions</title>
-<rect x="534" y="163" width="19" height="105" fill="#0d1027" />
-<rect x="534" y="163" width="19" height="2" fill="#ff8952" />
-<rect x="535" y="166" width="16" height="101" fill="url(#amber)" opacity=".9"/>
-<rect x="537" y="156" width="11" height="7" fill="#101023" />
-<rect x="542" y="146" width="2" height="13" fill="#111528" />
-<rect x="541" y="144" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="535" y="185" width="4" height="4" fill="#0d1027" />
-<rect x="535" y="214" width="6" height="4" fill="#0d1027" />
-<rect x="535" y="196" width="6" height="4" fill="#0d1027" />
-<rect x="535" y="247" width="4" height="4" fill="#0d1027" />
-<rect x="535" y="170" width="10" height="4" fill="#0d1027" />
-<rect x="535" y="263" width="16" height="4" fill="#0d1027" />
-<rect x="535" y="265" width="9" height="4" fill="#0d1027" />
-<rect x="535" y="192" width="7" height="4" fill="#0d1027" />
-<rect x="535" y="238" width="6" height="4" fill="#0d1027" />
-<rect x="535" y="168" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-1.0s"/>
+<g class="tower" style="animation-delay:0.736s"><title>2026-06-12 · 92 contributions</title>
+<rect x="534" y="173" width="19" height="95" fill="#0d1027" />
+<rect x="534" y="173" width="19" height="2" fill="#51cee9" />
+<rect x="535" y="176" width="16" height="91" fill="url(#windows)" opacity=".7"/>
+<rect x="537" y="166" width="11" height="7" fill="#101023" />
+<rect x="542" y="156" width="2" height="13" fill="#111528" />
+<rect x="541" y="154" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="535" y="242" width="13" height="4" fill="#0d1027" />
+<rect x="535" y="221" width="6" height="4" fill="#0d1027" />
+<rect x="535" y="208" width="15" height="4" fill="#0d1027" />
+<rect x="535" y="195" width="4" height="4" fill="#0d1027" />
+<rect x="535" y="224" width="6" height="4" fill="#0d1027" />
+<rect x="535" y="206" width="6" height="4" fill="#0d1027" />
+<rect x="535" y="257" width="4" height="4" fill="#0d1027" />
+<rect x="535" y="180" width="10" height="4" fill="#0d1027" />
+<rect x="535" y="178" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.768s"><title>2026-06-18 · 100 contributions</title>
-<rect x="556" y="164" width="19" height="104" fill="#0d1027" />
-<rect x="556" y="164" width="19" height="2" fill="#ff8952" />
-<rect x="557" y="167" width="16" height="100" fill="url(#amber)" opacity=".6"/>
-<rect x="559" y="157" width="11" height="7" fill="#101023" />
-<rect x="564" y="147" width="2" height="13" fill="#111528" />
-<rect x="563" y="145" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="557" y="231" width="7" height="4" fill="#0d1027" />
-<rect x="557" y="251" width="4" height="4" fill="#0d1027" />
-<rect x="557" y="265" width="8" height="4" fill="#0d1027" />
-<rect x="557" y="208" width="16" height="4" fill="#0d1027" />
-<rect x="557" y="266" width="16" height="4" fill="#0d1027" />
-<rect x="557" y="190" width="11" height="4" fill="#0d1027" />
-<rect x="557" y="250" width="6" height="4" fill="#0d1027" />
-<rect x="557" y="257" width="10" height="4" fill="#0d1027" />
-<rect x="557" y="197" width="6" height="4" fill="#0d1027" />
-<rect x="557" y="169" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-1.5s"/>
+<g class="tower" style="animation-delay:0.768s"><title>2026-06-19 · 132 contributions</title>
+<rect x="556" y="154" width="19" height="114" fill="#0d1027" />
+<rect x="556" y="154" width="19" height="2" fill="#ff8952" />
+<rect x="557" y="157" width="16" height="110" fill="url(#amber)" opacity=".9"/>
+<rect x="559" y="147" width="11" height="7" fill="#101023" />
+<rect x="564" y="137" width="2" height="13" fill="#111528" />
+<rect x="563" y="135" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="557" y="255" width="16" height="4" fill="#0d1027" />
+<rect x="557" y="203" width="7" height="4" fill="#0d1027" />
+<rect x="557" y="184" width="13" height="4" fill="#0d1027" />
+<rect x="557" y="172" width="10" height="4" fill="#0d1027" />
+<rect x="557" y="221" width="7" height="4" fill="#0d1027" />
+<rect x="557" y="241" width="4" height="4" fill="#0d1027" />
+<rect x="557" y="255" width="8" height="4" fill="#0d1027" />
+<rect x="557" y="198" width="16" height="4" fill="#0d1027" />
+<rect x="557" y="256" width="16" height="4" fill="#0d1027" />
+<rect x="557" y="180" width="11" height="4" fill="#0d1027" />
+<rect x="557" y="159" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-1.5s"/>
 </g>
-<g class="tower" style="animation-delay:0.800s"><title>2026-06-25 · 298 contributions</title>
-<rect x="578" y="89" width="19" height="179" fill="#0d1027" />
-<rect x="578" y="89" width="19" height="2" fill="#ff8952" />
-<rect x="579" y="92" width="16" height="175" fill="url(#amber)" opacity=".6"/>
-<rect x="581" y="82" width="11" height="7" fill="#101023" />
-<rect x="586" y="72" width="2" height="13" fill="#111528" />
-<rect x="585" y="70" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="579" y="127" width="10" height="4" fill="#0d1027" />
-<rect x="579" y="255" width="14" height="4" fill="#0d1027" />
-<rect x="579" y="245" width="16" height="4" fill="#0d1027" />
-<rect x="579" y="180" width="15" height="4" fill="#0d1027" />
-<rect x="579" y="231" width="6" height="4" fill="#0d1027" />
-<rect x="579" y="209" width="4" height="4" fill="#0d1027" />
-<rect x="579" y="124" width="10" height="4" fill="#0d1027" />
-<rect x="579" y="149" width="14" height="4" fill="#0d1027" />
-<rect x="579" y="96" width="15" height="4" fill="#0d1027" />
-<rect x="579" y="220" width="13" height="4" fill="#0d1027" />
-<rect x="579" y="182" width="16" height="4" fill="#0d1027" />
-<rect x="579" y="240" width="4" height="4" fill="#0d1027" />
-<rect x="579" y="218" width="4" height="4" fill="#0d1027" />
-<rect x="579" y="242" width="11" height="4" fill="#0d1027" />
-<rect x="579" y="219" width="6" height="4" fill="#0d1027" />
-<rect x="579" y="103" width="15" height="4" fill="#0d1027" />
-<rect x="579" y="94" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.0s"/>
+<g class="tower" style="animation-delay:0.800s"><title>2026-06-26 · 255 contributions</title>
+<rect x="578" y="110" width="19" height="158" fill="#0d1027" />
+<rect x="578" y="110" width="19" height="2" fill="#ff8952" />
+<rect x="579" y="113" width="16" height="154" fill="url(#amber)" opacity=".8"/>
+<rect x="581" y="103" width="11" height="7" fill="#101023" />
+<rect x="586" y="93" width="2" height="13" fill="#111528" />
+<rect x="585" y="91" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="579" y="145" width="15" height="4" fill="#0d1027" />
+<rect x="579" y="213" width="7" height="4" fill="#0d1027" />
+<rect x="579" y="153" width="11" height="4" fill="#0d1027" />
+<rect x="579" y="148" width="10" height="4" fill="#0d1027" />
+<rect x="579" y="266" width="16" height="4" fill="#0d1027" />
+<rect x="579" y="201" width="15" height="4" fill="#0d1027" />
+<rect x="579" y="252" width="6" height="4" fill="#0d1027" />
+<rect x="579" y="230" width="4" height="4" fill="#0d1027" />
+<rect x="579" y="145" width="10" height="4" fill="#0d1027" />
+<rect x="579" y="170" width="14" height="4" fill="#0d1027" />
+<rect x="579" y="117" width="15" height="4" fill="#0d1027" />
+<rect x="579" y="241" width="13" height="4" fill="#0d1027" />
+<rect x="579" y="203" width="16" height="4" fill="#0d1027" />
+<rect x="579" y="261" width="4" height="4" fill="#0d1027" />
+<rect x="579" y="115" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.832s"><title>2026-07-02 · 51 contributions</title>
-<rect x="600" y="194" width="19" height="74" fill="#0d1027" />
-<rect x="600" y="194" width="19" height="2" fill="#51cee9" />
-<rect x="601" y="197" width="16" height="70" fill="url(#windows)" opacity=".6"/>
-<rect x="603" y="187" width="11" height="7" fill="#101023" />
-<rect x="608" y="177" width="2" height="13" fill="#111528" />
-<rect x="607" y="175" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="601" y="240" width="11" height="4" fill="#0d1027" />
+<g class="tower" style="animation-delay:0.832s"><title>2026-07-03 · 68 contributions</title>
+<rect x="600" y="186" width="19" height="82" fill="#0d1027" />
+<rect x="600" y="186" width="19" height="2" fill="#51cee9" />
+<rect x="601" y="189" width="16" height="78" fill="url(#windows)" opacity=".6"/>
+<rect x="603" y="179" width="11" height="7" fill="#101023" />
+<rect x="608" y="169" width="2" height="13" fill="#111528" />
+<rect x="607" y="167" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="601" y="195" width="13" height="4" fill="#0d1027" />
+<rect x="601" y="245" width="12" height="4" fill="#0d1027" />
+<rect x="601" y="210" width="4" height="4" fill="#0d1027" />
+<rect x="601" y="250" width="16" height="4" fill="#0d1027" />
 <rect x="601" y="232" width="11" height="4" fill="#0d1027" />
-<rect x="601" y="237" width="12" height="4" fill="#0d1027" />
-<rect x="601" y="242" width="4" height="4" fill="#0d1027" />
-<rect x="601" y="249" width="9" height="4" fill="#0d1027" />
-<rect x="601" y="237" width="7" height="4" fill="#0d1027" />
-<rect x="601" y="199" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.5s"/>
+<rect x="601" y="224" width="11" height="4" fill="#0d1027" />
+<rect x="601" y="229" width="12" height="4" fill="#0d1027" />
+<rect x="601" y="191" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.5s"/>
 </g>
-<g class="tower" style="animation-delay:0.864s"><title>2026-07-09 · 92 contributions</title>
-<rect x="622" y="169" width="19" height="99" fill="#0d1027" />
-<rect x="622" y="169" width="19" height="2" fill="#51cee9" />
-<rect x="623" y="172" width="16" height="95" fill="url(#windows)" opacity=".8"/>
-<rect x="625" y="162" width="11" height="7" fill="#101023" />
-<rect x="630" y="152" width="2" height="13" fill="#111528" />
-<rect x="629" y="150" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="623" y="218" width="4" height="4" fill="#0d1027" />
-<rect x="623" y="193" width="7" height="4" fill="#0d1027" />
-<rect x="623" y="243" width="16" height="4" fill="#0d1027" />
-<rect x="623" y="190" width="12" height="4" fill="#0d1027" />
-<rect x="623" y="253" width="16" height="4" fill="#0d1027" />
-<rect x="623" y="194" width="10" height="4" fill="#0d1027" />
-<rect x="623" y="180" width="16" height="4" fill="#0d1027" />
-<rect x="623" y="213" width="16" height="4" fill="#0d1027" />
-<rect x="623" y="206" width="17" height="4" fill="#0d1027" />
-<rect x="623" y="174" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-3.0s"/>
+<g class="tower" style="animation-delay:0.864s"><title>2026-07-10 · 82 contributions</title>
+<rect x="622" y="178" width="19" height="90" fill="#0d1027" />
+<rect x="622" y="178" width="19" height="2" fill="#51cee9" />
+<rect x="623" y="181" width="16" height="86" fill="url(#windows)" opacity=".5"/>
+<rect x="625" y="171" width="11" height="7" fill="#101023" />
+<rect x="630" y="161" width="2" height="13" fill="#111528" />
+<rect x="629" y="159" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="623" y="186" width="10" height="4" fill="#0d1027" />
+<rect x="623" y="227" width="9" height="4" fill="#0d1027" />
+<rect x="623" y="204" width="15" height="4" fill="#0d1027" />
+<rect x="623" y="227" width="4" height="4" fill="#0d1027" />
+<rect x="623" y="202" width="7" height="4" fill="#0d1027" />
+<rect x="623" y="252" width="16" height="4" fill="#0d1027" />
+<rect x="623" y="199" width="12" height="4" fill="#0d1027" />
+<rect x="623" y="262" width="16" height="4" fill="#0d1027" />
+<rect x="623" y="183" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-3.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.896s"><title>2026-07-16 · 120 contributions</title>
-<rect x="644" y="154" width="19" height="114" fill="#0d1027" />
-<rect x="644" y="154" width="19" height="2" fill="#ff8952" />
-<rect x="645" y="157" width="16" height="110" fill="url(#amber)" opacity=".7"/>
-<rect x="647" y="147" width="11" height="7" fill="#101023" />
-<rect x="652" y="137" width="2" height="13" fill="#111528" />
-<rect x="651" y="135" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="645" y="260" width="8" height="4" fill="#0d1027" />
-<rect x="645" y="159" width="6" height="4" fill="#0d1027" />
-<rect x="645" y="202" width="5" height="4" fill="#0d1027" />
-<rect x="645" y="163" width="17" height="4" fill="#0d1027" />
-<rect x="645" y="225" width="13" height="4" fill="#0d1027" />
-<rect x="645" y="184" width="4" height="4" fill="#0d1027" />
-<rect x="645" y="231" width="10" height="4" fill="#0d1027" />
-<rect x="645" y="184" width="17" height="4" fill="#0d1027" />
-<rect x="645" y="260" width="10" height="4" fill="#0d1027" />
-<rect x="645" y="191" width="8" height="4" fill="#0d1027" />
-<rect x="645" y="159" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-0.0s"/>
+<g class="tower" style="animation-delay:0.896s"><title>2026-07-17 · 128 contributions</title>
+<rect x="644" y="156" width="19" height="112" fill="#0d1027" />
+<rect x="644" y="156" width="19" height="2" fill="#ff8952" />
+<rect x="645" y="159" width="16" height="108" fill="url(#amber)" opacity=".4"/>
+<rect x="647" y="149" width="11" height="7" fill="#101023" />
+<rect x="652" y="139" width="2" height="13" fill="#111528" />
+<rect x="651" y="137" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="645" y="211" width="16" height="4" fill="#0d1027" />
+<rect x="645" y="167" width="16" height="4" fill="#0d1027" />
+<rect x="645" y="200" width="16" height="4" fill="#0d1027" />
+<rect x="645" y="193" width="17" height="4" fill="#0d1027" />
+<rect x="645" y="222" width="17" height="4" fill="#0d1027" />
+<rect x="645" y="196" width="4" height="4" fill="#0d1027" />
+<rect x="645" y="179" width="9" height="4" fill="#0d1027" />
+<rect x="645" y="166" width="17" height="4" fill="#0d1027" />
+<rect x="645" y="165" width="17" height="4" fill="#0d1027" />
+<rect x="645" y="227" width="13" height="4" fill="#0d1027" />
+<rect x="645" y="161" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-0.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.928s"><title>2026-07-23 · 71 contributions</title>
-<rect x="666" y="181" width="19" height="87" fill="#0d1027" />
-<rect x="666" y="181" width="19" height="2" fill="#51cee9" />
-<rect x="667" y="184" width="16" height="83" fill="url(#windows)" opacity=".6"/>
-<rect x="669" y="174" width="11" height="7" fill="#101023" />
-<rect x="674" y="164" width="2" height="13" fill="#111528" />
-<rect x="673" y="162" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="667" y="244" width="10" height="4" fill="#0d1027" />
-<rect x="667" y="218" width="7" height="4" fill="#0d1027" />
-<rect x="667" y="233" width="8" height="4" fill="#0d1027" />
-<rect x="667" y="187" width="17" height="4" fill="#0d1027" />
-<rect x="667" y="216" width="5" height="4" fill="#0d1027" />
-<rect x="667" y="261" width="8" height="4" fill="#0d1027" />
-<rect x="667" y="206" width="10" height="4" fill="#0d1027" />
-<rect x="667" y="186" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.5s"/>
+<g class="tower" style="animation-delay:0.928s"><title>2026-07-24 · 56 contributions</title>
+<rect x="666" y="194" width="19" height="74" fill="#0d1027" />
+<rect x="666" y="194" width="19" height="2" fill="#51cee9" />
+<rect x="667" y="197" width="16" height="70" fill="url(#windows)" opacity=".4"/>
+<rect x="669" y="187" width="11" height="7" fill="#101023" />
+<rect x="674" y="177" width="2" height="13" fill="#111528" />
+<rect x="673" y="175" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="667" y="200" width="13" height="4" fill="#0d1027" />
+<rect x="667" y="248" width="17" height="4" fill="#0d1027" />
+<rect x="667" y="224" width="17" height="4" fill="#0d1027" />
+<rect x="667" y="249" width="8" height="4" fill="#0d1027" />
+<rect x="667" y="228" width="11" height="4" fill="#0d1027" />
+<rect x="667" y="257" width="10" height="4" fill="#0d1027" />
+<rect x="667" y="199" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.5s"/>
 </g>
-<g class="tower" style="animation-delay:0.960s"><title>2026-07-30 · 92 contributions</title>
-<rect x="688" y="169" width="19" height="99" fill="#0d1027" />
-<rect x="688" y="169" width="19" height="2" fill="#51cee9" />
-<rect x="689" y="172" width="16" height="95" fill="url(#windows)" opacity=".4"/>
-<rect x="691" y="162" width="11" height="7" fill="#101023" />
-<rect x="696" y="152" width="2" height="13" fill="#111528" />
-<rect x="695" y="150" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="689" y="205" width="8" height="4" fill="#0d1027" />
-<rect x="689" y="211" width="4" height="4" fill="#0d1027" />
-<rect x="689" y="212" width="8" height="4" fill="#0d1027" />
-<rect x="689" y="191" width="9" height="4" fill="#0d1027" />
-<rect x="689" y="190" width="15" height="4" fill="#0d1027" />
-<rect x="689" y="243" width="4" height="4" fill="#0d1027" />
-<rect x="689" y="172" width="8" height="4" fill="#0d1027" />
-<rect x="689" y="183" width="5" height="4" fill="#0d1027" />
-<rect x="689" y="250" width="14" height="4" fill="#0d1027" />
-<rect x="689" y="174" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.0s"/>
+<g class="tower" style="animation-delay:0.960s"><title>2026-07-31 · 110 contributions</title>
+<rect x="688" y="164" width="19" height="104" fill="#0d1027" />
+<rect x="688" y="164" width="19" height="2" fill="#ff8952" />
+<rect x="689" y="167" width="16" height="100" fill="url(#amber)" opacity=".5"/>
+<rect x="691" y="157" width="11" height="7" fill="#101023" />
+<rect x="696" y="147" width="2" height="13" fill="#111528" />
+<rect x="695" y="145" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="689" y="191" width="10" height="4" fill="#0d1027" />
+<rect x="689" y="200" width="15" height="4" fill="#0d1027" />
+<rect x="689" y="170" width="17" height="4" fill="#0d1027" />
+<rect x="689" y="256" width="8" height="4" fill="#0d1027" />
+<rect x="689" y="176" width="13" height="4" fill="#0d1027" />
+<rect x="689" y="203" width="17" height="4" fill="#0d1027" />
+<rect x="689" y="189" width="10" height="4" fill="#0d1027" />
+<rect x="689" y="197" width="8" height="4" fill="#0d1027" />
+<rect x="689" y="200" width="9" height="4" fill="#0d1027" />
+<rect x="689" y="169" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-1.0s"/>
 </g>
-<g class="tower" style="animation-delay:0.992s"><title>2026-08-06 · 66 contributions</title>
-<rect x="710" y="184" width="19" height="84" fill="#0d1027" />
-<rect x="710" y="184" width="19" height="2" fill="#51cee9" />
-<rect x="711" y="187" width="16" height="80" fill="url(#windows)" opacity=".5"/>
-<rect x="713" y="177" width="11" height="7" fill="#101023" />
-<rect x="718" y="167" width="2" height="13" fill="#111528" />
-<rect x="717" y="165" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="711" y="208" width="9" height="4" fill="#0d1027" />
-<rect x="711" y="263" width="7" height="4" fill="#0d1027" />
-<rect x="711" y="234" width="17" height="4" fill="#0d1027" />
-<rect x="711" y="208" width="5" height="4" fill="#0d1027" />
-<rect x="711" y="200" width="15" height="4" fill="#0d1027" />
-<rect x="711" y="208" width="14" height="4" fill="#0d1027" />
-<rect x="711" y="209" width="8" height="4" fill="#0d1027" />
-<rect x="711" y="189" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.5s"/>
+<g class="tower" style="animation-delay:0.992s"><title>2026-08-07 · 48 contributions</title>
+<rect x="710" y="199" width="19" height="69" fill="#0d1027" />
+<rect x="710" y="199" width="19" height="2" fill="#51cee9" />
+<rect x="711" y="202" width="16" height="65" fill="url(#windows)" opacity=".3"/>
+<rect x="713" y="192" width="11" height="7" fill="#101023" />
+<rect x="718" y="182" width="2" height="13" fill="#111528" />
+<rect x="717" y="180" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="711" y="242" width="8" height="4" fill="#0d1027" />
+<rect x="711" y="221" width="9" height="4" fill="#0d1027" />
+<rect x="711" y="220" width="15" height="4" fill="#0d1027" />
+<rect x="711" y="205" width="4" height="4" fill="#0d1027" />
+<rect x="711" y="238" width="5" height="4" fill="#0d1027" />
+<rect x="711" y="216" width="13" height="4" fill="#0d1027" />
+<rect x="711" y="204" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.5s"/>
 </g>
-<g class="tower" style="animation-delay:1.024s"><title>2026-08-13 · 178 contributions</title>
+<g class="tower" style="animation-delay:1.024s"><title>2026-08-14 · 195 contributions</title>
 <rect x="732" y="130" width="19" height="138" fill="#0d1027" />
 <rect x="732" y="130" width="19" height="2" fill="#ff8952" />
-<rect x="733" y="133" width="16" height="134" fill="url(#amber)" opacity=".6"/>
+<rect x="733" y="133" width="16" height="134" fill="url(#amber)" opacity=".8"/>
 <rect x="735" y="123" width="11" height="7" fill="#101023" />
 <rect x="740" y="113" width="2" height="13" fill="#111528" />
 <rect x="739" y="111" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="733" y="227" width="6" height="4" fill="#0d1027" />
+<rect x="733" y="212" width="13" height="4" fill="#0d1027" />
+<rect x="733" y="180" width="10" height="4" fill="#0d1027" />
+<rect x="733" y="176" width="5" height="4" fill="#0d1027" />
+<rect x="733" y="161" width="15" height="4" fill="#0d1027" />
+<rect x="733" y="176" width="14" height="4" fill="#0d1027" />
+<rect x="733" y="179" width="8" height="4" fill="#0d1027" />
+<rect x="733" y="247" width="13" height="4" fill="#0d1027" />
 <rect x="733" y="210" width="13" height="4" fill="#0d1027" />
 <rect x="733" y="136" width="13" height="4" fill="#0d1027" />
 <rect x="733" y="146" width="16" height="4" fill="#0d1027" />
 <rect x="733" y="246" width="10" height="4" fill="#0d1027" />
-<rect x="733" y="192" width="14" height="4" fill="#0d1027" />
-<rect x="733" y="189" width="14" height="4" fill="#0d1027" />
-<rect x="733" y="185" width="14" height="4" fill="#0d1027" />
-<rect x="733" y="137" width="17" height="4" fill="#0d1027" />
-<rect x="733" y="141" width="10" height="4" fill="#0d1027" />
-<rect x="733" y="142" width="17" height="4" fill="#0d1027" />
-<rect x="733" y="137" width="10" height="4" fill="#0d1027" />
-<rect x="733" y="248" width="9" height="4" fill="#0d1027" />
 <rect x="733" y="135" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.056s"><title>2026-08-20 · 37 contributions</title>
-<rect x="754" y="205" width="19" height="63" fill="#0d1027" />
-<rect x="754" y="205" width="19" height="2" fill="#51cee9" />
-<rect x="755" y="208" width="16" height="59" fill="url(#windows)" opacity=".9"/>
-<rect x="757" y="198" width="11" height="7" fill="#101023" />
-<rect x="762" y="188" width="2" height="13" fill="#111528" />
-<rect x="761" y="186" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="755" y="214" width="14" height="4" fill="#0d1027" />
-<rect x="755" y="231" width="9" height="4" fill="#0d1027" />
-<rect x="755" y="213" width="14" height="4" fill="#0d1027" />
-<rect x="755" y="243" width="7" height="4" fill="#0d1027" />
-<rect x="755" y="257" width="17" height="4" fill="#0d1027" />
-<rect x="755" y="210" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.5s"/>
+<g class="tower" style="animation-delay:1.056s"><title>2026-08-21 · 20 contributions</title>
+<rect x="754" y="224" width="19" height="44" fill="#0d1027" />
+<rect x="754" y="224" width="19" height="2" fill="#51cee9" />
+<rect x="755" y="227" width="16" height="40" fill="url(#windows)" opacity=".9"/>
+<rect x="755" y="241" width="14" height="4" fill="#0d1027" />
+<rect x="755" y="240" width="14" height="4" fill="#0d1027" />
+<rect x="755" y="265" width="7" height="4" fill="#0d1027" />
+<rect x="755" y="227" width="17" height="4" fill="#0d1027" />
+<rect x="755" y="229" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.5s"/>
 </g>
 <rect x="776" y="265" width="18" height="3" fill="#726694" />
 <rect x="798" y="265" width="18" height="3" fill="#726694" />
-<g class="tower" style="animation-delay:1.152s"><title>2026-09-10 · 7 contributions</title>
-<rect x="820" y="241" width="19" height="27" fill="#0d1027" />
-<rect x="820" y="241" width="19" height="2" fill="#51cee9" />
-<rect x="821" y="244" width="16" height="23" fill="url(#windows)" opacity=".9"/>
-<rect x="821" y="243" width="15" height="4" fill="#0d1027" />
-<rect x="821" y="248" width="11" height="4" fill="#0d1027" />
-<rect x="821" y="246" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.5s"/>
+<g class="tower" style="animation-delay:1.152s"><title>2026-09-11 · 7 contributions</title>
+<rect x="820" y="242" width="19" height="26" fill="#0d1027" />
+<rect x="820" y="242" width="19" height="2" fill="#51cee9" />
+<rect x="821" y="245" width="16" height="22" fill="url(#windows)" opacity=".3"/>
+<rect x="821" y="256" width="4" height="4" fill="#0d1027" />
+<rect x="821" y="263" width="4" height="4" fill="#0d1027" />
+<rect x="821" y="247" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.5s"/>
 </g>
-<g class="tower" style="animation-delay:1.184s"><title>2026-09-17 · 45 contributions</title>
-<rect x="842" y="198" width="19" height="70" fill="#0d1027" />
-<rect x="842" y="198" width="19" height="2" fill="#51cee9" />
-<rect x="843" y="201" width="16" height="66" fill="url(#windows)" opacity=".7"/>
-<rect x="845" y="191" width="11" height="7" fill="#101023" />
-<rect x="850" y="181" width="2" height="13" fill="#111528" />
-<rect x="849" y="179" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="843" y="262" width="6" height="4" fill="#0d1027" />
-<rect x="843" y="203" width="5" height="4" fill="#0d1027" />
-<rect x="843" y="217" width="10" height="4" fill="#0d1027" />
-<rect x="843" y="212" width="10" height="4" fill="#0d1027" />
-<rect x="843" y="253" width="8" height="4" fill="#0d1027" />
-<rect x="843" y="220" width="7" height="4" fill="#0d1027" />
-<rect x="843" y="203" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.0s"/>
+<g class="tower" style="animation-delay:1.184s"><title>2026-09-18 · 47 contributions</title>
+<rect x="842" y="200" width="19" height="68" fill="#0d1027" />
+<rect x="842" y="200" width="19" height="2" fill="#51cee9" />
+<rect x="843" y="203" width="16" height="64" fill="url(#windows)" opacity=".6"/>
+<rect x="845" y="193" width="11" height="7" fill="#101023" />
+<rect x="850" y="183" width="2" height="13" fill="#111528" />
+<rect x="849" y="181" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="843" y="260" width="9" height="4" fill="#0d1027" />
+<rect x="843" y="217" width="14" height="4" fill="#0d1027" />
+<rect x="843" y="250" width="9" height="4" fill="#0d1027" />
+<rect x="843" y="215" width="14" height="4" fill="#0d1027" />
+<rect x="843" y="231" width="16" height="4" fill="#0d1027" />
+<rect x="843" y="204" width="15" height="4" fill="#0d1027" />
+<rect x="843" y="205" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.216s"><title>2026-09-24 · 2 contributions</title>
-<rect x="864" y="253" width="19" height="15" fill="#0d1027" />
-<rect x="864" y="253" width="19" height="2" fill="#51cee9" />
-<rect x="865" y="256" width="16" height="11" fill="url(#windows)" opacity=".8"/>
-<rect x="865" y="260" width="12" height="4" fill="#0d1027" />
-<rect x="865" y="258" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.5s"/>
+<rect x="864" y="265" width="18" height="3" fill="#726694" />
+<g class="tower" style="animation-delay:1.248s"><title>2026-10-02 · 35 contributions</title>
+<rect x="886" y="209" width="19" height="59" fill="#0d1027" />
+<rect x="886" y="209" width="19" height="2" fill="#51cee9" />
+<rect x="887" y="212" width="16" height="55" fill="url(#windows)" opacity=".4"/>
+<rect x="887" y="240" width="13" height="4" fill="#0d1027" />
+<rect x="887" y="242" width="6" height="4" fill="#0d1027" />
+<rect x="887" y="250" width="4" height="4" fill="#0d1027" />
+<rect x="887" y="217" width="15" height="4" fill="#0d1027" />
+<rect x="887" y="219" width="10" height="4" fill="#0d1027" />
+<rect x="887" y="214" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.248s"><title>2026-10-01 · 35 contributions</title>
-<rect x="886" y="207" width="19" height="61" fill="#0d1027" />
-<rect x="886" y="207" width="19" height="2" fill="#51cee9" />
-<rect x="887" y="210" width="16" height="57" fill="url(#windows)" opacity=".4"/>
-<rect x="889" y="200" width="11" height="7" fill="#101023" />
-<rect x="894" y="190" width="2" height="13" fill="#111528" />
-<rect x="893" y="188" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="887" y="241" width="7" height="4" fill="#0d1027" />
-<rect x="887" y="222" width="14" height="4" fill="#0d1027" />
-<rect x="887" y="209" width="4" height="4" fill="#0d1027" />
-<rect x="887" y="238" width="13" height="4" fill="#0d1027" />
-<rect x="887" y="264" width="8" height="4" fill="#0d1027" />
-<rect x="887" y="212" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.0s"/>
+<g class="tower" style="animation-delay:1.280s"><title>2026-10-09 · 29 contributions</title>
+<rect x="908" y="215" width="19" height="53" fill="#0d1027" />
+<rect x="908" y="215" width="19" height="2" fill="#51cee9" />
+<rect x="909" y="218" width="16" height="49" fill="url(#windows)" opacity=".3"/>
+<rect x="909" y="244" width="14" height="4" fill="#0d1027" />
+<rect x="909" y="243" width="8" height="4" fill="#0d1027" />
+<rect x="909" y="227" width="7" height="4" fill="#0d1027" />
+<rect x="909" y="259" width="16" height="4" fill="#0d1027" />
+<rect x="909" y="220" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.5s"/>
 </g>
-<g class="tower" style="animation-delay:1.280s"><title>2026-10-08 · 5 contributions</title>
-<rect x="908" y="245" width="19" height="23" fill="#0d1027" />
-<rect x="908" y="245" width="19" height="2" fill="#51cee9" />
-<rect x="909" y="248" width="16" height="19" fill="url(#windows)" opacity=".8"/>
-<rect x="909" y="262" width="12" height="4" fill="#0d1027" />
-<rect x="909" y="256" width="15" height="4" fill="#0d1027" />
-<rect x="909" y="250" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-2.5s"/>
+<g class="tower" style="animation-delay:1.312s"><title>2026-10-16 · 7 contributions</title>
+<rect x="930" y="242" width="19" height="26" fill="#0d1027" />
+<rect x="930" y="242" width="19" height="2" fill="#51cee9" />
+<rect x="931" y="245" width="16" height="22" fill="url(#windows)" opacity=".5"/>
+<rect x="931" y="261" width="7" height="4" fill="#0d1027" />
+<rect x="931" y="260" width="7" height="4" fill="#0d1027" />
+<rect x="931" y="247" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-3.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.312s"><title>2026-10-15 · 26 contributions</title>
-<rect x="930" y="215" width="19" height="53" fill="#0d1027" />
-<rect x="930" y="215" width="19" height="2" fill="#51cee9" />
-<rect x="931" y="218" width="16" height="49" fill="url(#windows)" opacity=".5"/>
-<rect x="931" y="231" width="12" height="4" fill="#0d1027" />
-<rect x="931" y="251" width="11" height="4" fill="#0d1027" />
-<rect x="931" y="226" width="12" height="4" fill="#0d1027" />
-<rect x="931" y="224" width="17" height="4" fill="#0d1027" />
-<rect x="931" y="220" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-3.0s"/>
+<g class="tower" style="animation-delay:1.344s"><title>2026-10-23 · 45 contributions</title>
+<rect x="952" y="202" width="19" height="66" fill="#0d1027" />
+<rect x="952" y="202" width="19" height="2" fill="#51cee9" />
+<rect x="953" y="205" width="16" height="62" fill="url(#windows)" opacity=".4"/>
+<rect x="955" y="195" width="11" height="7" fill="#101023" />
+<rect x="960" y="185" width="2" height="13" fill="#111528" />
+<rect x="959" y="183" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="953" y="262" width="14" height="4" fill="#0d1027" />
+<rect x="953" y="204" width="4" height="4" fill="#0d1027" />
+<rect x="953" y="262" width="11" height="4" fill="#0d1027" />
+<rect x="953" y="240" width="17" height="4" fill="#0d1027" />
+<rect x="953" y="220" width="15" height="4" fill="#0d1027" />
+<rect x="953" y="235" width="12" height="4" fill="#0d1027" />
+<rect x="953" y="207" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.344s"><title>2026-10-22 · 50 contributions</title>
-<rect x="952" y="195" width="19" height="73" fill="#0d1027" />
-<rect x="952" y="195" width="19" height="2" fill="#51cee9" />
-<rect x="953" y="198" width="16" height="69" fill="url(#windows)" opacity=".4"/>
-<rect x="955" y="188" width="11" height="7" fill="#101023" />
-<rect x="960" y="178" width="2" height="13" fill="#111528" />
-<rect x="959" y="176" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="953" y="202" width="17" height="4" fill="#0d1027" />
-<rect x="953" y="219" width="17" height="4" fill="#0d1027" />
-<rect x="953" y="261" width="9" height="4" fill="#0d1027" />
-<rect x="953" y="264" width="8" height="4" fill="#0d1027" />
-<rect x="953" y="214" width="15" height="4" fill="#0d1027" />
-<rect x="953" y="201" width="17" height="4" fill="#0d1027" />
-<rect x="953" y="200" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-0.0s"/>
-</g>
-<g class="tower" style="animation-delay:1.376s"><title>2026-10-29 · 1 contributions</title>
+<g class="tower" style="animation-delay:1.376s"><title>2026-10-30 · 1 contributions</title>
 <rect x="974" y="258" width="19" height="10" fill="#0d1027" />
 <rect x="974" y="258" width="19" height="2" fill="#51cee9" />
-<rect x="975" y="261" width="16" height="6" fill="url(#windows)" opacity=".9"/>
+<rect x="975" y="261" width="16" height="6" fill="url(#windows)" opacity=".5"/>
 </g>
-<g class="tower" style="animation-delay:1.408s"><title>2026-11-05 · 2 contributions</title>
-<rect x="996" y="253" width="19" height="15" fill="#0d1027" />
-<rect x="996" y="253" width="19" height="2" fill="#51cee9" />
-<rect x="997" y="256" width="16" height="11" fill="url(#windows)" opacity=".4"/>
-<rect x="997" y="263" width="15" height="4" fill="#0d1027" />
-<rect x="997" y="258" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.0s"/>
+<g class="tower" style="animation-delay:1.408s"><title>2026-11-06 · 5 contributions</title>
+<rect x="996" y="246" width="19" height="22" fill="#0d1027" />
+<rect x="996" y="246" width="19" height="2" fill="#51cee9" />
+<rect x="997" y="249" width="16" height="18" fill="url(#windows)" opacity=".8"/>
+<rect x="997" y="256" width="7" height="4" fill="#0d1027" />
+<rect x="997" y="264" width="16" height="4" fill="#0d1027" />
+<rect x="997" y="251" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.440s"><title>2026-11-12 · 48 contributions</title>
-<rect x="1018" y="196" width="19" height="72" fill="#0d1027" />
-<rect x="1018" y="196" width="19" height="2" fill="#51cee9" />
-<rect x="1019" y="199" width="16" height="68" fill="url(#windows)" opacity=".6"/>
-<rect x="1021" y="189" width="11" height="7" fill="#101023" />
-<rect x="1026" y="179" width="2" height="13" fill="#111528" />
-<rect x="1025" y="177" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="1019" y="252" width="15" height="4" fill="#0d1027" />
-<rect x="1019" y="252" width="14" height="4" fill="#0d1027" />
-<rect x="1019" y="233" width="14" height="4" fill="#0d1027" />
-<rect x="1019" y="201" width="17" height="4" fill="#0d1027" />
-<rect x="1019" y="198" width="7" height="4" fill="#0d1027" />
-<rect x="1019" y="214" width="4" height="4" fill="#0d1027" />
-<rect x="1019" y="201" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.5s"/>
+<g class="tower" style="animation-delay:1.440s"><title>2026-11-13 · 76 contributions</title>
+<rect x="1018" y="182" width="19" height="86" fill="#0d1027" />
+<rect x="1018" y="182" width="19" height="2" fill="#51cee9" />
+<rect x="1019" y="185" width="16" height="82" fill="url(#windows)" opacity=".7"/>
+<rect x="1021" y="175" width="11" height="7" fill="#101023" />
+<rect x="1026" y="165" width="2" height="13" fill="#111528" />
+<rect x="1025" y="163" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="1019" y="244" width="6" height="4" fill="#0d1027" />
+<rect x="1019" y="253" width="5" height="4" fill="#0d1027" />
+<rect x="1019" y="204" width="15" height="4" fill="#0d1027" />
+<rect x="1019" y="189" width="17" height="4" fill="#0d1027" />
+<rect x="1019" y="206" width="17" height="4" fill="#0d1027" />
+<rect x="1019" y="248" width="9" height="4" fill="#0d1027" />
+<rect x="1019" y="257" width="12" height="4" fill="#0d1027" />
+<rect x="1019" y="187" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-1.5s"/>
 </g>
-<g class="tower" style="animation-delay:1.472s"><title>2026-11-19 · 127 contributions</title>
-<rect x="1040" y="151" width="19" height="117" fill="#0d1027" />
-<rect x="1040" y="151" width="19" height="2" fill="#ff8952" />
-<rect x="1041" y="154" width="16" height="113" fill="url(#amber)" opacity=".7"/>
-<rect x="1043" y="144" width="11" height="7" fill="#101023" />
-<rect x="1048" y="134" width="2" height="13" fill="#111528" />
-<rect x="1047" y="132" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="1041" y="164" width="12" height="4" fill="#0d1027" />
-<rect x="1041" y="254" width="14" height="4" fill="#0d1027" />
-<rect x="1041" y="213" width="6" height="4" fill="#0d1027" />
-<rect x="1041" y="189" width="10" height="4" fill="#0d1027" />
-<rect x="1041" y="204" width="16" height="4" fill="#0d1027" />
-<rect x="1041" y="233" width="9" height="4" fill="#0d1027" />
-<rect x="1041" y="174" width="15" height="4" fill="#0d1027" />
-<rect x="1041" y="266" width="12" height="4" fill="#0d1027" />
-<rect x="1041" y="189" width="6" height="4" fill="#0d1027" />
-<rect x="1041" y="239" width="9" height="4" fill="#0d1027" />
-<rect x="1041" y="156" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.0s"/>
+<g class="tower" style="animation-delay:1.472s"><title>2026-11-20 · 107 contributions</title>
+<rect x="1040" y="165" width="19" height="103" fill="#0d1027" />
+<rect x="1040" y="165" width="19" height="2" fill="#ff8952" />
+<rect x="1041" y="168" width="16" height="99" fill="url(#amber)" opacity=".5"/>
+<rect x="1043" y="158" width="11" height="7" fill="#101023" />
+<rect x="1048" y="148" width="2" height="13" fill="#111528" />
+<rect x="1047" y="146" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="1041" y="265" width="6" height="4" fill="#0d1027" />
+<rect x="1041" y="259" width="15" height="4" fill="#0d1027" />
+<rect x="1041" y="250" width="15" height="4" fill="#0d1027" />
+<rect x="1041" y="171" width="17" height="4" fill="#0d1027" />
+<rect x="1041" y="189" width="12" height="4" fill="#0d1027" />
+<rect x="1041" y="260" width="10" height="4" fill="#0d1027" />
+<rect x="1041" y="221" width="15" height="4" fill="#0d1027" />
+<rect x="1041" y="221" width="14" height="4" fill="#0d1027" />
+<rect x="1041" y="202" width="14" height="4" fill="#0d1027" />
+<rect x="1041" y="170" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.504s"><title>2026-11-26 · 113 contributions</title>
-<rect x="1062" y="158" width="19" height="110" fill="#0d1027" />
-<rect x="1062" y="158" width="19" height="2" fill="#ff8952" />
-<rect x="1063" y="161" width="16" height="106" fill="url(#amber)" opacity=".5"/>
-<rect x="1065" y="151" width="11" height="7" fill="#101023" />
-<rect x="1070" y="141" width="2" height="13" fill="#111528" />
-<rect x="1069" y="139" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="1063" y="214" width="5" height="4" fill="#0d1027" />
-<rect x="1063" y="252" width="4" height="4" fill="#0d1027" />
-<rect x="1063" y="181" width="11" height="4" fill="#0d1027" />
-<rect x="1063" y="200" width="16" height="4" fill="#0d1027" />
-<rect x="1063" y="164" width="12" height="4" fill="#0d1027" />
-<rect x="1063" y="262" width="16" height="4" fill="#0d1027" />
-<rect x="1063" y="225" width="6" height="4" fill="#0d1027" />
-<rect x="1063" y="219" width="8" height="4" fill="#0d1027" />
-<rect x="1063" y="214" width="12" height="4" fill="#0d1027" />
-<rect x="1063" y="168" width="17" height="4" fill="#0d1027" />
-<rect x="1063" y="163" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.5s"/>
+<g class="tower" style="animation-delay:1.504s"><title>2026-11-27 · 104 contributions</title>
+<rect x="1062" y="167" width="19" height="101" fill="#0d1027" />
+<rect x="1062" y="167" width="19" height="2" fill="#ff8952" />
+<rect x="1063" y="170" width="16" height="97" fill="url(#amber)" opacity=".3"/>
+<rect x="1065" y="160" width="11" height="7" fill="#101023" />
+<rect x="1070" y="150" width="2" height="13" fill="#111528" />
+<rect x="1069" y="148" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="1063" y="169" width="7" height="4" fill="#0d1027" />
+<rect x="1063" y="259" width="13" height="4" fill="#0d1027" />
+<rect x="1063" y="185" width="4" height="4" fill="#0d1027" />
+<rect x="1063" y="233" width="5" height="4" fill="#0d1027" />
+<rect x="1063" y="240" width="16" height="4" fill="#0d1027" />
+<rect x="1063" y="255" width="11" height="4" fill="#0d1027" />
+<rect x="1063" y="191" width="8" height="4" fill="#0d1027" />
+<rect x="1063" y="224" width="10" height="4" fill="#0d1027" />
+<rect x="1063" y="249" width="9" height="4" fill="#0d1027" />
+<rect x="1063" y="172" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-2.5s"/>
 </g>
-<g class="tower" style="animation-delay:1.536s"><title>2026-12-03 · 41 contributions</title>
+<g class="tower" style="animation-delay:1.536s"><title>2026-12-04 · 45 contributions</title>
 <rect x="1084" y="202" width="19" height="66" fill="#0d1027" />
 <rect x="1084" y="202" width="19" height="2" fill="#51cee9" />
-<rect x="1085" y="205" width="16" height="62" fill="url(#windows)" opacity=".3"/>
+<rect x="1085" y="205" width="16" height="62" fill="url(#windows)" opacity=".4"/>
 <rect x="1087" y="195" width="11" height="7" fill="#101023" />
 <rect x="1092" y="185" width="2" height="13" fill="#111528" />
 <rect x="1091" y="183" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="1085" y="251" width="17" height="4" fill="#0d1027" />
-<rect x="1085" y="215" width="5" height="4" fill="#0d1027" />
-<rect x="1085" y="237" width="9" height="4" fill="#0d1027" />
-<rect x="1085" y="242" width="15" height="4" fill="#0d1027" />
-<rect x="1085" y="224" width="9" height="4" fill="#0d1027" />
-<rect x="1085" y="210" width="6" height="4" fill="#0d1027" />
+<rect x="1085" y="249" width="12" height="4" fill="#0d1027" />
+<rect x="1085" y="222" width="6" height="4" fill="#0d1027" />
+<rect x="1085" y="247" width="9" height="4" fill="#0d1027" />
+<rect x="1085" y="227" width="10" height="4" fill="#0d1027" />
+<rect x="1085" y="210" width="15" height="4" fill="#0d1027" />
+<rect x="1085" y="204" width="6" height="4" fill="#0d1027" />
 <rect x="1085" y="207" width="16" height="3" fill="#51cee9" class="wake" style="animation-delay:-3.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.568s"><title>2026-12-10 · 211 contributions</title>
-<rect x="1106" y="117" width="19" height="151" fill="#0d1027" />
-<rect x="1106" y="117" width="19" height="2" fill="#ff8952" />
-<rect x="1107" y="120" width="16" height="147" fill="url(#amber)" opacity=".5"/>
-<rect x="1109" y="110" width="11" height="7" fill="#101023" />
-<rect x="1114" y="100" width="2" height="13" fill="#111528" />
-<rect x="1113" y="98" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="1107" y="195" width="16" height="4" fill="#0d1027" />
-<rect x="1107" y="246" width="7" height="4" fill="#0d1027" />
-<rect x="1107" y="158" width="13" height="4" fill="#0d1027" />
-<rect x="1107" y="264" width="13" height="4" fill="#0d1027" />
-<rect x="1107" y="239" width="7" height="4" fill="#0d1027" />
-<rect x="1107" y="224" width="10" height="4" fill="#0d1027" />
-<rect x="1107" y="261" width="8" height="4" fill="#0d1027" />
-<rect x="1107" y="140" width="16" height="4" fill="#0d1027" />
-<rect x="1107" y="170" width="17" height="4" fill="#0d1027" />
-<rect x="1107" y="213" width="8" height="4" fill="#0d1027" />
-<rect x="1107" y="242" width="17" height="4" fill="#0d1027" />
-<rect x="1107" y="177" width="10" height="4" fill="#0d1027" />
-<rect x="1107" y="226" width="17" height="4" fill="#0d1027" />
-<rect x="1107" y="122" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-0.0s"/>
+<g class="tower" style="animation-delay:1.568s"><title>2026-12-11 · 207 contributions</title>
+<rect x="1106" y="125" width="19" height="143" fill="#0d1027" />
+<rect x="1106" y="125" width="19" height="2" fill="#ff8952" />
+<rect x="1107" y="128" width="16" height="139" fill="url(#amber)" opacity=".6"/>
+<rect x="1109" y="118" width="11" height="7" fill="#101023" />
+<rect x="1114" y="108" width="2" height="13" fill="#111528" />
+<rect x="1113" y="106" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="1107" y="208" width="16" height="4" fill="#0d1027" />
+<rect x="1107" y="135" width="12" height="4" fill="#0d1027" />
+<rect x="1107" y="257" width="6" height="4" fill="#0d1027" />
+<rect x="1107" y="246" width="8" height="4" fill="#0d1027" />
+<rect x="1107" y="236" width="12" height="4" fill="#0d1027" />
+<rect x="1107" y="144" width="17" height="4" fill="#0d1027" />
+<rect x="1107" y="127" width="15" height="4" fill="#0d1027" />
+<rect x="1107" y="172" width="5" height="4" fill="#0d1027" />
+<rect x="1107" y="262" width="9" height="4" fill="#0d1027" />
+<rect x="1107" y="209" width="9" height="4" fill="#0d1027" />
+<rect x="1107" y="151" width="6" height="4" fill="#0d1027" />
+<rect x="1107" y="207" width="17" height="4" fill="#0d1027" />
+<rect x="1107" y="203" width="16" height="4" fill="#0d1027" />
+<rect x="1107" y="130" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-0.0s"/>
 </g>
-<g class="tower" style="animation-delay:1.600s"><title>2026-12-17 · 354 contributions</title>
+<g class="tower" style="animation-delay:1.600s"><title>2026-12-18 · 387 contributions</title>
 <rect x="1128" y="73" width="19" height="195" fill="#0d1027" />
 <rect x="1128" y="73" width="19" height="2" fill="#ff8952" />
-<rect x="1129" y="76" width="16" height="191" fill="url(#amber)" opacity=".8"/>
+<rect x="1129" y="76" width="16" height="191" fill="url(#amber)" opacity=".6"/>
 <rect x="1131" y="66" width="11" height="7" fill="#101023" />
 <rect x="1136" y="56" width="2" height="13" fill="#111528" />
 <rect x="1135" y="54" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="1129" y="247" width="5" height="4" fill="#0d1027" />
-<rect x="1129" y="248" width="6" height="4" fill="#0d1027" />
-<rect x="1129" y="188" width="8" height="4" fill="#0d1027" />
-<rect x="1129" y="215" width="15" height="4" fill="#0d1027" />
-<rect x="1129" y="175" width="15" height="4" fill="#0d1027" />
-<rect x="1129" y="202" width="6" height="4" fill="#0d1027" />
-<rect x="1129" y="192" width="4" height="4" fill="#0d1027" />
-<rect x="1129" y="80" width="12" height="4" fill="#0d1027" />
-<rect x="1129" y="161" width="5" height="4" fill="#0d1027" />
-<rect x="1129" y="150" width="5" height="4" fill="#0d1027" />
-<rect x="1129" y="240" width="16" height="4" fill="#0d1027" />
-<rect x="1129" y="176" width="13" height="4" fill="#0d1027" />
-<rect x="1129" y="246" width="14" height="4" fill="#0d1027" />
-<rect x="1129" y="146" width="7" height="4" fill="#0d1027" />
-<rect x="1129" y="262" width="10" height="4" fill="#0d1027" />
-<rect x="1129" y="169" width="9" height="4" fill="#0d1027" />
-<rect x="1129" y="76" width="14" height="4" fill="#0d1027" />
+<rect x="1129" y="128" width="14" height="4" fill="#0d1027" />
+<rect x="1129" y="114" width="13" height="4" fill="#0d1027" />
+<rect x="1129" y="220" width="13" height="4" fill="#0d1027" />
+<rect x="1129" y="224" width="11" height="4" fill="#0d1027" />
+<rect x="1129" y="137" width="13" height="4" fill="#0d1027" />
+<rect x="1129" y="180" width="10" height="4" fill="#0d1027" />
+<rect x="1129" y="217" width="8" height="4" fill="#0d1027" />
+<rect x="1129" y="96" width="16" height="4" fill="#0d1027" />
+<rect x="1129" y="231" width="15" height="4" fill="#0d1027" />
+<rect x="1129" y="126" width="17" height="4" fill="#0d1027" />
+<rect x="1129" y="169" width="8" height="4" fill="#0d1027" />
+<rect x="1129" y="231" width="14" height="4" fill="#0d1027" />
+<rect x="1129" y="198" width="17" height="4" fill="#0d1027" />
+<rect x="1129" y="133" width="10" height="4" fill="#0d1027" />
+<rect x="1129" y="182" width="17" height="4" fill="#0d1027" />
+<rect x="1129" y="254" width="14" height="4" fill="#0d1027" />
+<rect x="1129" y="103" width="16" height="4" fill="#0d1027" />
 <rect x="1129" y="78" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-0.5s"/>
 </g>
-<g class="tower" style="animation-delay:1.632s"><title>2026-12-24 · 295 contributions</title>
-<rect x="1150" y="90" width="19" height="178" fill="#0d1027" />
-<rect x="1150" y="90" width="19" height="2" fill="#ff8952" />
-<rect x="1151" y="93" width="16" height="174" fill="url(#amber)" opacity=".7"/>
-<rect x="1153" y="83" width="11" height="7" fill="#101023" />
-<rect x="1158" y="73" width="2" height="13" fill="#111528" />
-<rect x="1157" y="71" width="4" height="4" fill="#ff5c32" class="red"/>
-<rect x="1151" y="142" width="15" height="4" fill="#0d1027" />
-<rect x="1151" y="164" width="17" height="4" fill="#0d1027" />
-<rect x="1151" y="263" width="13" height="4" fill="#0d1027" />
-<rect x="1151" y="145" width="8" height="4" fill="#0d1027" />
-<rect x="1151" y="168" width="6" height="4" fill="#0d1027" />
-<rect x="1151" y="109" width="15" height="4" fill="#0d1027" />
-<rect x="1151" y="146" width="15" height="4" fill="#0d1027" />
-<rect x="1151" y="116" width="12" height="4" fill="#0d1027" />
-<rect x="1151" y="243" width="7" height="4" fill="#0d1027" />
-<rect x="1151" y="255" width="6" height="4" fill="#0d1027" />
-<rect x="1151" y="128" width="7" height="4" fill="#0d1027" />
-<rect x="1151" y="139" width="16" height="4" fill="#0d1027" />
-<rect x="1151" y="181" width="9" height="4" fill="#0d1027" />
-<rect x="1151" y="212" width="14" height="4" fill="#0d1027" />
-<rect x="1151" y="221" width="15" height="4" fill="#0d1027" />
-<rect x="1151" y="171" width="7" height="4" fill="#0d1027" />
-<rect x="1151" y="95" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-1.0s"/>
+<g class="tower" style="animation-delay:1.632s"><title>2026-12-25 · 265 contributions</title>
+<rect x="1150" y="107" width="19" height="161" fill="#0d1027" />
+<rect x="1150" y="107" width="19" height="2" fill="#ff8952" />
+<rect x="1151" y="110" width="16" height="157" fill="url(#amber)" opacity=".8"/>
+<rect x="1153" y="100" width="11" height="7" fill="#101023" />
+<rect x="1158" y="90" width="2" height="13" fill="#111528" />
+<rect x="1157" y="88" width="4" height="4" fill="#ff5c32" class="red"/>
+<rect x="1151" y="153" width="11" height="4" fill="#0d1027" />
+<rect x="1151" y="183" width="12" height="4" fill="#0d1027" />
+<rect x="1151" y="209" width="15" height="4" fill="#0d1027" />
+<rect x="1151" y="236" width="6" height="4" fill="#0d1027" />
+<rect x="1151" y="226" width="4" height="4" fill="#0d1027" />
+<rect x="1151" y="114" width="12" height="4" fill="#0d1027" />
+<rect x="1151" y="195" width="5" height="4" fill="#0d1027" />
+<rect x="1151" y="184" width="5" height="4" fill="#0d1027" />
+<rect x="1151" y="210" width="13" height="4" fill="#0d1027" />
+<rect x="1151" y="180" width="7" height="4" fill="#0d1027" />
+<rect x="1151" y="219" width="9" height="4" fill="#0d1027" />
+<rect x="1151" y="204" width="4" height="4" fill="#0d1027" />
+<rect x="1151" y="257" width="16" height="4" fill="#0d1027" />
+<rect x="1151" y="159" width="15" height="4" fill="#0d1027" />
+<rect x="1151" y="112" width="16" height="3" fill="#ff8952" class="wake" style="animation-delay:-1.0s"/>
 </g>
 <rect x="24" y="213" width="4" height="68" fill="#111123" />
 <rect x="14" y="217" width="26" height="3" fill="#111123" />
@@ -1584,7 +1562,7 @@
 <rect x="798" y="276" width="18" height="3" fill="#26233a" />
 <rect x="820" y="276" width="18" height="3" fill="#565476" />
 <rect x="842" y="276" width="18" height="3" fill="#565476" />
-<rect x="864" y="276" width="18" height="3" fill="#565476" />
+<rect x="864" y="276" width="18" height="3" fill="#26233a" />
 <rect x="886" y="276" width="18" height="3" fill="#565476" />
 <rect x="908" y="276" width="18" height="3" fill="#565476" />
 <rect x="930" y="276" width="18" height="3" fill="#565476" />
@@ -1601,9 +1579,9 @@
 <rect x="22" y="13" width="265" height="158" rx="9" fill="#090b18" opacity=".83"/>
 <g font-family="monospace" fill="#ffe8ce" font-weight="bold">
 <text x="38" y="48" font-size="21" letter-spacing="3" fill="#ff9861">GITHUB ACTIVITY</text>
-<text x="33" y="125" font-size="81" letter-spacing="-4">3,099</text>
+<text x="33" y="125" font-size="81" letter-spacing="-4">3,104</text>
 <text x="40" y="157" font-size="20">CONTRIBUTIONS</text>
-<text x="1162" y="40" text-anchor="end" font-size="19" fill="#83e7ff">149 ACTIVE DAYS</text>
-<text x="30" y="322" font-size="21">01 Jan 2026</text>
-<text x="600" y="322" font-size="20" text-anchor="middle" fill="#ffac76">52 WEEKS  /  PEAK 354 IN ONE WEEK</text>
-<text x="1170" y="322" text-anchor="end" font-size="21">30 Dec 2026</text></g></svg>
+<text x="1162" y="40" text-anchor="end" font-size="19" fill="#83e7ff">150 ACTIVE DAYS</text>
+<text x="30" y="322" font-size="21">02 Jan 2026</text>
+<text x="600" y="322" font-size="20" text-anchor="middle" fill="#ffac76">52 WEEKS  /  PEAK 387 IN ONE WEEK</text>
+<text x="1170" y="322" text-anchor="end" font-size="21">31 Dec 2026</text></g></svg>
